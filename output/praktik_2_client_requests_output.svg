@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="809" height="546" viewBox="0 0 809 546">
+<rect width="809" height="546" rx="8" fill="#0d1117"/>
+<rect width="809" height="40" fill="#202630"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f56"/>
+<circle cx="42" cy="20" r="6" fill="#ffbd2e"/>
+<circle cx="62" cy="20" r="6" fill="#27c93f"/>
+<text x="86" y="25" font-family="monospace" font-size="13" fill="#c8d1d9">terminal — praktik_2_client_requests.py</text>
+<text x="22" y="66" font-family="monospace" font-size="15" font-weight="bold" fill="#7ee787" xml:space="preserve">$ python3 praktik_2_client_requests.py</text>
+<text x="22" y="87" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">[INFO] POST /v1/produk -&gt; 401</text>
+<text x="22" y="108" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">[WARNING]   response error: {&#x27;data&#x27;: {&#x27;auth&#x27;: &#x27;token tidak valid&#x27;}, &#x27;status&#x27;: &#x27;fail&#x27;}</text>
+<text x="22" y="129" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">[INFO] GET /v1/produk -&gt; 200</text>
+<text x="22" y="150" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">[INFO] POST /v1/produk -&gt; 201</text>
+<text x="22" y="171" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">[INFO] PATCH /v1/produk/7 -&gt; 200</text>
+<text x="22" y="192" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">[INFO] PUT /v1/produk/7 -&gt; 200</text>
+<text x="22" y="213" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">[INFO] DELETE /v1/produk/7 -&gt; 204</text>
+<text x="22" y="234" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">[INFO] GET /v1/produk -&gt; 200</text>
+<text x="22" y="255" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">=== Praktik 2: Client requests + Autentikasi Bearer ===</text>
+<text x="22" y="276" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve"></text>
+<text x="22" y="297" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">Server API inventori berjalan di http://127.0.0.1:46683</text>
+<text x="22" y="318" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve"></text>
+<text x="22" y="339" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">POST tanpa token ditolak: status 401</text>
+<text x="22" y="360" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve"></text>
+<text x="22" y="381" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">daftar(per_page=3): 200, 3 item, total 6</text>
+<text x="22" y="402" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">tambah Monitor: 201, id baru 7</text>
+<text x="22" y="423" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">ubah stok Monitor -&gt; 12: 200, stok sekarang 12</text>
+<text x="22" y="444" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">ganti (PUT) Monitor: 200, nama=Monitor 27 inch, harga=3400000</text>
+<text x="22" y="465" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">hapus Monitor: 204</text>
+<text x="22" y="486" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">daftar kategori Elektronik: 200, [&#x27;Laptop&#x27;, &#x27;Mouse Wireless&#x27;, &#x27;Keyboard Mechanical&#x27;]</text>
+<text x="22" y="507" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve"></text>
+<text x="22" y="528" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">Server dimatikan. Semua operasi tercatat di log di atas.</text>
+</svg>

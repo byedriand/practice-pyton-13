@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1421" height="357" viewBox="0 0 1421 357">
+<rect width="1421" height="357" rx="8" fill="#0d1117"/>
+<rect width="1421" height="40" fill="#202630"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f56"/>
+<circle cx="42" cy="20" r="6" fill="#ffbd2e"/>
+<circle cx="62" cy="20" r="6" fill="#27c93f"/>
+<text x="86" y="25" font-family="monospace" font-size="13" fill="#c8d1d9">terminal — praktik_1_api_inventori.py</text>
+<text x="22" y="66" font-family="monospace" font-size="15" font-weight="bold" fill="#7ee787" xml:space="preserve">$ python3 praktik_1_api_inventori.py</text>
+<text x="22" y="87" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">=== Praktik 1: REST API Flask Inventori (JSend) ===</text>
+<text x="22" y="108" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve"></text>
+<text x="22" y="129" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">GET /api/v1/produk?page=1&amp;per_page=4           -&gt; 200 data=4 item, meta={&#x27;has_next&#x27;: True, &#x27;page&#x27;: 1, &#x27;per_page&#x27;: 4, &#x27;total&#x27;: 6}</text>
+<text x="22" y="150" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">GET /api/v1/produk?page=2&amp;per_page=4           -&gt; 200 data=2 item, meta={&#x27;has_next&#x27;: False, &#x27;page&#x27;: 2, &#x27;per_page&#x27;: 4, &#x27;total&#x27;: 6}</text>
+<text x="22" y="171" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">GET /api/v1/produk?kategori=Elektronik         -&gt; 200 data=3 item, meta={&#x27;has_next&#x27;: False, &#x27;page&#x27;: 1, &#x27;per_page&#x27;: 10, &#x27;total&#x27;: 3}</text>
+<text x="22" y="192" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">POST /api/v1/produk (Monitor, valid)           -&gt; 201 data={&#x27;harga&#x27;: 2100000, &#x27;id&#x27;: 7, &#x27;kategori&#x27;: &#x27;Elektronik&#x27;, &#x27;nama&#x27;: &#x27;Monitor 24 inch&#x27;, &#x27;stok&#x27;: 15}</text>
+<text x="22" y="213" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">POST /api/v1/produk (harga negatif, invalid)   -&gt; 422 fail={&#x27;harga&#x27;: &#x27;harga harus angka &gt;= 0&#x27;}</text>
+<text x="22" y="234" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">PUT /api/v1/produk/2 (full update)             -&gt; 200 data={&#x27;harga&#x27;: 325000, &#x27;id&#x27;: 2, &#x27;kategori&#x27;: &#x27;Elektronik&#x27;, &#x27;nama&#x27;: &#x27;Mouse Wireless Pro&#x27;, &#x27;stok&#x27;: 35}</text>
+<text x="22" y="255" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">PUT /api/v1/produk/2 (field kurang -&gt; 422)     -&gt; 422 fail={&#x27;harga&#x27;: &#x27;field wajib diisi&#x27;, &#x27;kategori&#x27;: &#x27;field wajib diisi&#x27;, &#x27;nama&#x27;: &#x27;field wajib diisi&#x27;}</text>
+<text x="22" y="276" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">PATCH /api/v1/produk/2 (stok saja)             -&gt; 200 data={&#x27;harga&#x27;: 325000, &#x27;id&#x27;: 2, &#x27;kategori&#x27;: &#x27;Elektronik&#x27;, &#x27;nama&#x27;: &#x27;Mouse Wireless Pro&#x27;, &#x27;stok&#x27;: 30}</text>
+<text x="22" y="297" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">DELETE /api/v1/produk/6                        -&gt; 204 </text>
+<text x="22" y="318" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">DELETE /api/v1/produk/6 (lagi -&gt; 404)          -&gt; 404 fail={&#x27;id&#x27;: &#x27;produk tidak ditemukan&#x27;}</text>
+<text x="22" y="339" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">GET /api/v1/produk?kategori=ATK (akhir)        -&gt; 200 data=2 item, meta={&#x27;has_next&#x27;: False, &#x27;page&#x27;: 1, &#x27;per_page&#x27;: 10, &#x27;total&#x27;: 2}</text>
+</svg>

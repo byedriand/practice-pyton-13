@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="809" height="336" viewBox="0 0 809 336">
+<rect width="809" height="336" rx="8" fill="#0d1117"/>
+<rect width="809" height="40" fill="#202630"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f56"/>
+<circle cx="42" cy="20" r="6" fill="#ffbd2e"/>
+<circle cx="62" cy="20" r="6" fill="#27c93f"/>
+<text x="86" y="25" font-family="monospace" font-size="13" fill="#c8d1d9">terminal — praktik_5_async_aiohttp.py</text>
+<text x="22" y="66" font-family="monospace" font-size="15" font-weight="bold" fill="#7ee787" xml:space="preserve">$ python3 praktik_5_async_aiohttp.py</text>
+<text x="22" y="87" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">=== Praktik 5: aiohttp Sekuensial vs Konkuren ===</text>
+<text x="22" y="108" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve"></text>
+<text x="22" y="129" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">5 endpoint lambat (delay 0.3 dtk/endpoint, endpoint 5 error 500)</text>
+<text x="22" y="150" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve"></text>
+<text x="22" y="171" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">Sekuensial : 1.51 dtk (4 sukses, 1 gagal)</text>
+<text x="22" y="192" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">Konkuren   : 0.31 dtk (4 sukses, 1 gagal)</text>
+<text x="22" y="213" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">  error tertangani: http://127.0.0.1:46037/api/lambat/5 -&gt; 500: simulasi error server</text>
+<text x="22" y="234" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve"></text>
+<text x="22" y="255" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">Speedup factor: 4.9x lebih cepat</text>
+<text x="22" y="276" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">Konkuren menang karena 5 penantian I/O berjalan bersamaan,</text>
+<text x="22" y="297" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">bukan bergantian; error satu endpoint tidak menggagalkan</text>
+<text x="22" y="318" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">yang lain berkat return_exceptions=True.</text>
+</svg>

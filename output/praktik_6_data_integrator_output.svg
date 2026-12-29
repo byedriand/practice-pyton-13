@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="802" height="546" viewBox="0 0 802 546">
+<rect width="802" height="546" rx="8" fill="#0d1117"/>
+<rect width="802" height="40" fill="#202630"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f56"/>
+<circle cx="42" cy="20" r="6" fill="#ffbd2e"/>
+<circle cx="62" cy="20" r="6" fill="#27c93f"/>
+<text x="86" y="25" font-family="monospace" font-size="13" fill="#c8d1d9">terminal — praktik_6_data_integrator.py</text>
+<text x="22" y="66" font-family="monospace" font-size="15" font-weight="bold" fill="#7ee787" xml:space="preserve">$ python3 praktik_6_data_integrator.py</text>
+<text x="22" y="87" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">[INFO] Health check sumber: OK</text>
+<text x="22" y="108" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">[INFO] Extract mahasiswa: 12 baris</text>
+<text x="22" y="129" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">[INFO] Extract dosen: 6 baris</text>
+<text x="22" y="150" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">[INFO] Extract mata_kuliah: 6 baris</text>
+<text x="22" y="171" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">[INFO] Duplikat NIM 20241320011 dibuang</text>
+<text x="22" y="192" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">[INFO] Transform selesai: 11 mahasiswa, 6 dosen, 6 mata kuliah</text>
+<text x="22" y="213" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">[INFO] Load selesai: 23 baris ter-upsert ke integrasi_akademik.db</text>
+<text x="22" y="234" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">[INFO] Pipeline selesai: 23 records dalam 0.18 dtk</text>
+<text x="22" y="255" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">=== Praktik 6: DataIntegrator ETL Asinkron ===</text>
+<text x="22" y="276" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve"></text>
+<text x="22" y="297" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">Flask API sumber berjalan di http://127.0.0.1:34261</text>
+<text x="22" y="318" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve"></text>
+<text x="22" y="339" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve"></text>
+<text x="22" y="360" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">Metrik pipeline: {&#x27;loaded&#x27;: 23, &#x27;elapsed_detik&#x27;: 0.18}</text>
+<text x="22" y="381" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve"></text>
+<text x="22" y="402" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">--- Verifikasi integritas data tujuan ---</text>
+<text x="22" y="423" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">  mahasiswa   : 11 baris</text>
+<text x="22" y="444" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">  dosen       : 6 baris</text>
+<text x="22" y="465" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">  mata_kuliah : 6 baris</text>
+<text x="22" y="486" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">  NIM duplikat tersisa: 0</text>
+<text x="22" y="507" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">  Rata-rata IPK mahasiswa: 3.34</text>
+<text x="22" y="528" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">  IPK tertinggi: Rina Marlina (3.90, cum laude)</text>
+</svg>

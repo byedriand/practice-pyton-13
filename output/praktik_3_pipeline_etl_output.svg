@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="802" height="483" viewBox="0 0 802 483">
+<rect width="802" height="483" rx="8" fill="#0d1117"/>
+<rect width="802" height="40" fill="#202630"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f56"/>
+<circle cx="42" cy="20" r="6" fill="#ffbd2e"/>
+<circle cx="62" cy="20" r="6" fill="#27c93f"/>
+<text x="86" y="25" font-family="monospace" font-size="13" fill="#c8d1d9">terminal — praktik_3_pipeline_etl.py</text>
+<text x="22" y="66" font-family="monospace" font-size="15" font-weight="bold" fill="#7ee787" xml:space="preserve">$ python3 praktik_3_pipeline_etl.py</text>
+<text x="22" y="87" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">=== Praktik 3: Pipeline ETL API -&gt; SQLite ===</text>
+<text x="22" y="108" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve"></text>
+<text x="22" y="129" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">API sumber berjalan di http://127.0.0.1:46687 (request pertama kena 429)</text>
+<text x="22" y="150" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve"></text>
+<text x="22" y="171" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">--- EXTRACT (auto-pagination + backoff) ---</text>
+<text x="22" y="192" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">  [backoff] 429 dari mahasiswa, coba lagi dalam 0.1 dtk (percobaan 1)</text>
+<text x="22" y="213" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">Mahasiswa mentah: 12 baris, Dosen mentah: 6 baris</text>
+<text x="22" y="234" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve"></text>
+<text x="22" y="255" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">--- TRANSFORM ---</text>
+<text x="22" y="276" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">  [transform] duplikat NIM 20241320011 dibuang</text>
+<text x="22" y="297" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">Mahasiswa bersih: 11 baris, Dosen bersih: 6 baris</text>
+<text x="22" y="318" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve"></text>
+<text x="22" y="339" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">--- LOAD ke SQLite ---</text>
+<text x="22" y="360" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">etl_akademik.db: mahasiswa=11, dosen=6</text>
+<text x="22" y="381" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">Contoh hasil transformasi:</text>
+<text x="22" y="402" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">  20241320051 | Rina Marlina             | IPK 3.90 | aktif | cum laude</text>
+<text x="22" y="423" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">  20241320014 | Nayla Rabia Gustari      | IPK 3.85 | aktif | cum laude</text>
+<text x="22" y="444" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">  20241320031 | Siti Nurhaliza           | IPK 3.75 | aktif | cum laude</text>
+<text x="22" y="465" font-family="monospace" font-size="15" fill="#e6edf3" xml:space="preserve">  non-aktif: Dewi Lestari (semester 15)</text>
+</svg>
